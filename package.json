@@ -1,0 +1,7 @@
+{
+  "name": "scanme-ai-gatekeeper",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "deploy": "npx --yes wrangler@latest deploy" }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "scanme-ai-gatekeeper",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-28",
+  "workers_dev": true,
+  "ai": { "binding": "AI" },
+  "durable_objects": { "bindings": [{ "name": "GATEKEEPER", "class_name": "Gatekeeper" }] },
+  "exports": { "Gatekeeper": { "type": "durable-object", "storage": "sqlite" } },
+  "observability": { "enabled": false }
+}

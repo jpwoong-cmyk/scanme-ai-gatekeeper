@@ -1,1 +1,3 @@
-# scanme-ai-gatekeeper
+# SCANme AI Gatekeeper Worker
+
+Deploy this directory as its own Cloudflare Worker, in the same account as your Workers AI quota. `wrangler.jsonc` declares the `AI` native binding and `GATEKEEPER` SQLite-backed Durable Object. Use latest Wrangler (`npx --yes wrangler@latest deploy`) or a Cloudflare Workers Builds Git repository with this directory as its root. Set `GATEWAY_SECRET` and `TURNSTILE_SECRET_KEY` as Cloudflare secrets, optionally `GOOGLE_WEB_RISK_API_KEY`. Do not store secrets in the repository. The Vercel gateway must have the same shared secret and the deployed Worker origin. The protected endpoint is POST `/investigate`; the root intentionally returns 404. Read the package `SETUP.md` for full instructions and limitations.
